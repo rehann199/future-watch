@@ -132,11 +132,11 @@ Verified on the live site:
 
 Problem, approach and trade-off for each: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Platform and Status
+## Platform
 
 | | |
 |---|---|
-| **Status** | In production at [futurewatch.co](https://futurewatch.co) |
+| **Public site** | [futurewatch.co](https://futurewatch.co) |
 | **Platform** | Web (single-page app) |
 
 ## Documentation
